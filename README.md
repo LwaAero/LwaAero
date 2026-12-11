@@ -28,24 +28,32 @@ Here, I share free tools and simple explanations. My goal is to help people lear
 
 <a id="arabic"></a>
 
-# مرحباً، أنا Lwa
+<div dir="rtl" align="right">
 
-أحب البرمجة، وأحب أتعلم شيء جديد كل يوم. هنا في GitHub أنزل أدواتي وأشرحها بكلام بسيط.
+<h1>مرحباً، أنا Lwa</h1>
 
-## وش أسوي؟
+<p>أحب البرمجة، وأحب أتعلم شيء جديد كل يوم. هنا في GitHub أنزل أدواتي وأشرحها بكلام بسيط.</p>
 
-- مواقع
-- متاجر إلكترونية
-- لوحات تحكم
-- أدوات أتمتة
-- أنظمة تراخيص
-- بوتات Discord
+<h2>وش أسوي؟</h2>
 
-## هنا في GitHub
+<ul>
+<li>مواقع</li>
+<li>متاجر إلكترونية</li>
+<li>لوحات تحكم</li>
+<li>أدوات أتمتة</li>
+<li>أنظمة تراخيص</li>
+<li>بوتات Discord</li>
+</ul>
 
-هنا أنزل أدوات مجانية وشرحاً بسيطاً. هدفي الناس تتعلم البرمجة وتختصر وقتها.
+<h2>هنا في GitHub</h2>
 
-## تواصل معي
+<p>هنا أنزل أدوات مجانية وشرحاً بسيطاً. هدفي الناس تتعلم البرمجة وتختصر وقتها.</p>
 
-- البريد: [tm.kil.lwa@outlook.com](mailto:tm.kil.lwa@outlook.com)
-- Discord: [Lwa_](https://discord.com/users/592946414276050945)
+<h2>تواصل معي</h2>
+
+<ul>
+<li>البريد: <a href="mailto:tm.kil.lwa@outlook.com">tm.kil.lwa@outlook.com</a></li>
+<li>Discord: <a href="https://discord.com/users/592946414276050945">Lwa_</a></li>
+</ul>
+
+</div>
