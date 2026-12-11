@@ -1,31 +1,51 @@
-# مرحباً، أنا Lwa
+[English](#english) | [عربي](#arabic)
 
-أحب البرمجة، وأسوي مواقع وبوتات وأدوات بسيطة تساعد الناس في شغلهم اليومي.
+<a id="english"></a>
 
-كنت موقف فترة، والحين رجعت أرتب حسابي هنا. بنزل أدوات ومشاريع صغيرة، وأشرح كل شيء بكلام بسيط يقدر أي شخص يفهمه.
+# Hi, I'm Lwa
 
-## وش أسوي؟
+I love programming, and I love learning something new every day. Here on GitHub, I share my tools and explain them in simple words.
 
-- مواقع بسيطة وسريعة
-- متاجر وصفحات تعريفية
-- لوحات تحكم سهلة
-- بوتات Discord
-- أدوات صغيرة للمبرمجين وأصحاب المواقع
-- أتمتة للأشياء اللي تتكرر وتأخذ وقت
+## What I make
 
-## وش أستخدم؟
+- Websites
+- Online stores
+- Dashboards
+- Automation tools
+- License systems
+- Discord bots
 
-Python وJavaScript وGo وHTML وCSS، وأتعلم أشياء جديدة مع كل مشروع.
+## Here on GitHub
 
-## الموقع
+Here, I share free tools and simple explanations. My goal is to help people learn programming and save time.
 
-موقعي السابق موقف حالياً. أشتغل على موقع جديد الحين، وبنزله هنا أول ما يجهز.
+## Contact me
 
-## تواصل معي
-
-- البريد: tm.kil.lwa@outlook.com
-- Discord: https://discord.com/users/592946414276050945
+- Email: [tm.kil.lwa@outlook.com](mailto:tm.kil.lwa@outlook.com)
+- Discord: [Lwa_](https://discord.com/users/592946414276050945)
 
 ---
 
-I build simple websites, Discord bots, and small tools that help people. I explain things in plain words, without complicated terms.
+<a id="arabic"></a>
+
+# مرحباً، أنا Lwa
+
+أحب البرمجة، وأحب أتعلم شيء جديد كل يوم. هنا في GitHub أنزل أدواتي وأشرحها بكلام بسيط.
+
+## وش أسوي؟
+
+- مواقع
+- متاجر إلكترونية
+- لوحات تحكم
+- أدوات أتمتة
+- أنظمة تراخيص
+- بوتات Discord
+
+## هنا في GitHub
+
+هنا أنزل أدوات مجانية وشرحاً بسيطاً. هدفي الناس تتعلم البرمجة وتختصر وقتها.
+
+## تواصل معي
+
+- البريد: [tm.kil.lwa@outlook.com](mailto:tm.kil.lwa@outlook.com)
+- Discord: [Lwa_](https://discord.com/users/592946414276050945)
