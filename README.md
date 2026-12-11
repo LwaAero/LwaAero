@@ -52,8 +52,8 @@ Here, I share free tools and simple explanations. My goal is to help people lear
 <h2>تواصل معي</h2>
 
 <ul>
-<li>البريد: <a href="mailto:tm.kil.lwa@outlook.com"><span dir="ltr">tm.kil.lwa@outlook.com</span></a></li>
-<li><span dir="ltr">Discord: <a href="https://discord.com/users/592946414276050945">Lwa_</a></span></li>
+<li>الإيميل: <a href="mailto:tm.kil.lwa@outlook.com"><span dir="ltr">tm.kil.lwa@outlook.com</span></a></li>
+<li>الديسكورد: <a href="https://discord.com/users/592946414276050945"><span dir="ltr">Lwa_</span></a></li>
 </ul>
 
 </div>
