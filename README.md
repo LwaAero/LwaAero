@@ -1,34 +1,31 @@
-# Hi, I'm Lwa! 👋
-### Web Development 🟢 | AIO Tools & Automation 🟣 | Bot Developer 🔵
-> **6+ Years of Experience** building high-performance systems. [lwaaero.com](https://lwaaero.com)
+# مرحباً، أنا Lwa
+
+أحب البرمجة، وأسوي مواقع وبوتات وأدوات بسيطة تساعد الناس في شغلهم اليومي.
+
+كنت موقف فترة، والحين رجعت أرتب حسابي هنا. بنزل أدوات ومشاريع صغيرة، وأشرح كل شيء بكلام بسيط يقدر أي شخص يفهمه.
+
+## وش أسوي؟
+
+- مواقع بسيطة وسريعة
+- متاجر وصفحات تعريفية
+- لوحات تحكم سهلة
+- بوتات Discord
+- أدوات صغيرة للمبرمجين وأصحاب المواقع
+- أتمتة للأشياء اللي تتكرر وتأخذ وقت
+
+## وش أستخدم؟
+
+Python وJavaScript وGo وHTML وCSS، وأتعلم أشياء جديدة مع كل مشروع.
+
+## الموقع
+
+الموقع الجديد بيكون على **lwa.sa**، وأشتغل عليه الحين.
+
+## تواصل معي
+
+- البريد: tm.kil.lwa@outlook.com
+- Discord: https://discord.com/users/592946414276050945
 
 ---
 
-### SERVICES & SOLUTIONS
-
-
-
-| Category | What I Build & Deliver |
-| :--- | :--- |
-| **Web Development** | **Landing Pages** (SEO Ready), **E-commerce**, and **Admin Panels**. |
-| **AIO & Automation** | **AIO Tools** (High-speed), **Workflow Automation**, and **License Systems**. |
-| **Bot Developer** | **Advanced Ecosystems** (Moderation, Economy) & **API Integrations**. |
-
----
-
-### TECHNICAL CAPABILITIES
-* **Web:** Architecture, Pixel-perfect UI, and Extreme Optimization (CDN/WebP).
-* **AIO:** Multi-threaded Logic, HWID Protection, and Task Synchronization.
-* **Bots:** High-load Handling, Complex Command Logic, and External Database Linking.
-
----
-
-### GET IN TOUCH WITH ME
-If you are interested in collaborating on a project or working together, **feel free to reach out to me**:
-
-* **Email:** [tm.kil.lwa@outlook.com](mailto:tm.kil.lwa@outlook.com)
-* **Portfolio:** [lwaaero.com](https://lwaaero.com)
-* **Discord:** [Contact on Discord](https://discord.com/users/592946414276050945)
-
----
-<div align="right"><small><b>focused on performance • scalability • automation</b></small></div>
+I build simple websites, Discord bots, and small tools that help people. I explain things in plain words, without complicated terms.
